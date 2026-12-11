@@ -136,6 +136,14 @@ function plume_register_scripts () {
 add_action('wp_enqueue_scripts', 'plume_register_scripts');
 
 /**
+ * Enqueue the login screen styles.
+ */
+function plume_login_styles () {
+	wp_enqueue_style('plume-login-style', get_template_directory_uri() . '/assets/css/login.css', ['login'], wp_get_theme()->get('Version'));
+}
+add_action('login_enqueue_scripts', 'plume_login_styles');
+
+/**
  * Include a skip to content link at the top of the page so that users can bypass the menu.
  */
 function plume_skip_link () {

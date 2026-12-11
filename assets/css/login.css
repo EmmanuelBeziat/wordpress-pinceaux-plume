@@ -1,0 +1,238 @@
+/**
+ * Login screen styles, matching the front-end theme.
+ */
+
+@font-face {
+	font-family: 'Amatic SC';
+	src: local('Amatic SC Bold'), local('AmaticSC-Bold'),
+		url('../fonts/amatic-sc/AmaticSC-Bold.woff2') format('woff2'),
+		url('../fonts/amatic-sc/AmaticSC-Bold.woff') format('woff');
+	font-weight: bold;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root {
+	--color-text: #222;
+	--color-link: #d35066;
+	--color-link-hover: #7c2635;
+	--color-line: rgba(0, 0, 0, .25);
+	--font-title: 'Amatic SC';
+	--font-body: "Segoe UI", "Helvetica Neue", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body.login {
+	display: grid;
+	place-items: center;
+	min-height: 100vh;
+	padding: 2rem 1rem;
+	box-sizing: border-box;
+	background: #e0e0da url('../img/paintbrushes.jpg') no-repeat 50% 50% / cover;
+	color: var(--color-text);
+	font-family: var(--font-body);
+}
+
+.login #login {
+	width: 100%;
+	max-width: 25rem;
+	margin: 0;
+	padding: 2.5rem;
+	box-sizing: border-box;
+	background: #fff;
+	box-shadow: 0 0 20px rgba(0, 0, 0, .25);
+}
+
+/* Title ------------------------------------- */
+
+.login h1 {
+	margin-bottom: 2rem;
+}
+
+.login h1 a {
+	width: auto;
+	height: auto;
+	margin: 0;
+	padding: 0;
+	background: none;
+	color: var(--color-link);
+	font: 700 2.8rem/1 var(--font-title);
+	text-indent: 0;
+	text-decoration: none;
+	overflow: visible;
+}
+
+.login h1 a:hover,
+.login h1 a:focus {
+	color: var(--color-link-hover);
+	box-shadow: none;
+}
+
+/* Form -------------------------------------- */
+
+.login form {
+	margin: 0;
+	padding: 0;
+	background: none;
+	border: 0;
+	box-shadow: none;
+	overflow: visible;
+}
+
+.login label {
+	font-size: .85rem;
+	letter-spacing: .02em;
+	text-transform: uppercase;
+	color: #555;
+}
+
+.login form .input,
+.login input[type="text"],
+.login input[type="password"],
+.login input[type="email"] {
+	margin: .25rem 0 1.5rem;
+	padding: .6rem 0;
+	min-height: 0;
+	background: none;
+	border: 0;
+	border-bottom: 2px solid var(--color-line);
+	border-radius: 0;
+	box-shadow: none;
+	font-size: 1.15rem;
+	transition: border-color .35s ease-out;
+}
+
+.login form .input:focus,
+.login input[type="text"]:focus,
+.login input[type="password"]:focus,
+.login input[type="email"]:focus {
+	border-color: var(--color-link);
+	box-shadow: none;
+	outline: 0;
+	transition: border-color .15s ease-in;
+}
+
+.login .button.wp-hide-pw {
+	color: var(--color-text);
+}
+
+.login .button.wp-hide-pw:focus {
+	border-color: var(--color-link);
+	box-shadow: 0 0 0 1px var(--color-link);
+}
+
+.login form input[type="checkbox"] {
+	border-color: var(--color-line);
+	border-radius: 0;
+}
+
+.login form input[type="checkbox"]:focus {
+	border-color: var(--color-link);
+	box-shadow: 0 0 0 1px var(--color-link);
+}
+
+.login form input[type="checkbox"]:checked::before {
+	filter: grayscale(1) brightness(.3);
+}
+
+.login .forgetmenot label {
+	font-size: .9rem;
+	text-transform: none;
+	letter-spacing: 0;
+}
+
+.login .submit {
+	clear: both;
+	padding-top: 1.5rem;
+}
+
+.login .button-primary,
+.wp-core-ui .button-primary {
+	float: none;
+	width: 100%;
+	padding: .9em 1.44em;
+	min-height: 0;
+	background: var(--color-link);
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+	color: #fff;
+	font-size: .95rem;
+	font-weight: 600;
+	letter-spacing: .0333em;
+	line-height: 1.25;
+	text-transform: uppercase;
+	text-shadow: none;
+	transition: background-color .15s linear;
+}
+
+.wp-core-ui .button-primary:hover,
+.wp-core-ui .button-primary:focus {
+	background: var(--color-link-hover);
+	color: #fff;
+	box-shadow: none;
+}
+
+.wp-core-ui .button-primary:focus-visible {
+	outline: 2px solid var(--color-link-hover);
+	outline-offset: 2px;
+}
+
+/* Messages ---------------------------------- */
+
+.login .message,
+.login .notice,
+.login .success,
+.login #login_error {
+	margin: 0 0 1.5rem;
+	padding: .75rem 1rem;
+	background: #f6f6f3;
+	border-left: 4px solid var(--color-link);
+	box-shadow: none;
+	font-size: .9rem;
+}
+
+.login .success,
+.login .notice-success {
+	border-left-color: #6b8f5e;
+}
+
+/* Links ------------------------------------- */
+
+.login #nav,
+.login #backtoblog {
+	margin: 1rem 0 0;
+	padding: 0;
+	font-size: .85rem;
+	text-align: center;
+}
+
+.login #nav {
+	margin-top: 2rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid rgba(0, 0, 0, .1);
+}
+
+.login #nav a,
+.login #backtoblog a {
+	color: var(--color-link);
+	text-decoration: underline;
+}
+
+.login #nav a:hover,
+.login #nav a:focus,
+.login #backtoblog a:hover,
+.login #backtoblog a:focus {
+	color: var(--color-link-hover);
+	text-decoration: none;
+	box-shadow: none;
+}
+
+.login .privacy-policy-page-link,
+.login .language-switcher {
+	padding: .5rem 1rem;
+	background: rgba(255, 255, 255, .85);
+}
+
+.login .privacy-policy-page-link a {
+	color: var(--color-link);
+}
