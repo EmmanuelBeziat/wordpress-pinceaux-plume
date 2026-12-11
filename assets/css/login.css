@@ -21,6 +21,15 @@
 	--font-body: "Segoe UI", "Helvetica Neue", Roboto, Helvetica, Arial, sans-serif;
 }
 
+body.login.wp-core-ui {
+	--wp-admin-theme-color: #d35066;
+	--wp-admin-theme-color--rgb: 211, 80, 102;
+	--wp-admin-theme-color-darker-10: #7c2635;
+	--wp-admin-theme-color-darker-10--rgb: 124, 38, 53;
+	--wp-admin-theme-color-darker-20: #7c2635;
+	--wp-admin-theme-color-darker-20--rgb: 124, 38, 53;
+}
+
 body.login {
 	display: grid;
 	place-items: center;
@@ -128,10 +137,6 @@ body.login {
 .login form input[type="checkbox"]:focus {
 	border-color: var(--color-link);
 	box-shadow: 0 0 0 1px var(--color-link);
-}
-
-.login form input[type="checkbox"]:checked::before {
-	filter: grayscale(1) brightness(.3);
 }
 
 .login .forgetmenot label {
